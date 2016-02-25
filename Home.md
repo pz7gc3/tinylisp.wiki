@@ -4,5 +4,5 @@ The tinylisp is a primarily a learning project. The idea is that I sometimes ant
 
 I've also tried out to build the library using TDD/BDD practices. I worked out really nice. I You are familiar with _Node.js_ I'm sure You can figure it out. Assuming You have node installed this should get You going.
 
-npm install
-npm test
+    npm install
+    npm test
